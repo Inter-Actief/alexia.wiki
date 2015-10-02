@@ -85,7 +85,7 @@ The `static` and `media` directories should be writeable by the UNIX user runnin
 ## Temporary webserver
 You can start Alexia using a temporary webserver with the following command:
 ```
-python manage.py 0:8000
+python manage.py runserver 0:8000
 ```
 This will make Alexia available on port 8000 on your server. You can visit Alexia on `http://yourserver:8000/`.
 
