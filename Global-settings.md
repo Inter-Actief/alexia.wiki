@@ -1,4 +1,4 @@
-Most of the settings in ``settings.py`` and ``local_settings.py`` are Django settings and are documented on [the Django site](https://docs.djangoproject.com/en/1.7/ref/settings/).
+Most of the settings in ``settings.py`` and ``local_settings.py`` are Django settings and are documented on [the Django site](https://docs.djangoproject.com/en/1.8/ref/settings/).
 
 ## Alexia specific settings
 ### RADIUS_DICT
